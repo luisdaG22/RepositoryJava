@@ -1,0 +1,12 @@
+srping:
+  datasource:
+    url: jdbc:h2:new.hotel
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+  h2:
+    console:
+      enabled: true
